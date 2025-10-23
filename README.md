@@ -40,6 +40,6 @@ method-override 🔄 — Enable PATCH & DELETE in forms
 
 Aslam Siddiki
 
-Web Developer Intern | MERN Stack Learner
+Web Developer Intern | MERN Stack Learner <br>
 📧 aslam.sidd888@gmail.com
 
