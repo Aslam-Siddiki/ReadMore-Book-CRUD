@@ -1,0 +1,227 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+
+body {
+    background-color: azure;
+    
+}
+
+.nav-bar {
+    height: 4rem;
+    width: 100%;
+    background-color: #1A2A4F;
+    position: fixed;
+    padding: 10px;
+    z-index: 1000;
+    display: flex;
+    flex-wrap: wrap;
+    flex: row;
+    justify-content:space-evenly;
+    align-items: center;
+    font-size: 1.5rem;
+    margin: auto;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color:white;
+}
+
+.nav-bar h1 {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-left: 2rem;
+}
+
+.book {
+    height: auto;
+    width: 25rem;
+    border: 3px solid rebeccapurple;
+    border-radius: 8px;
+    text-align: center;
+    position: relative;
+    top: 7rem;
+    margin: 10px;
+    padding: 10px;
+    background-image: url(image.jpg);
+    background-size: cover;
+}
+
+.book:hover {
+    box-shadow: 3px 4px 4px grey;
+    transition: all 0.3s linear;
+}
+
+.book .content {
+    height: 12rem;
+}
+
+button {
+    height: 2.5rem;
+    width: 6rem;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.det-btn{
+    background-color: #2196F3;
+}
+
+.det-btn:hover{
+    background-color: #080ba0;
+}
+
+.edit-btn {
+    background-color: #4CAF50;
+}
+
+.edit-btn:hover {
+    background-color: green;
+}
+
+.del-btn {
+    background-color: red;
+} 
+.del-btn:hover {
+    background-color:#d00909;
+} 
+
+.container .book .title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 650px){
+    .sm {
+        display: none;
+       
+    }
+
+    .nav-link {
+        font-size: 1.25rem;
+    }
+}
+
+.main {
+    height: auto;
+    width: 42rem;
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+    top: 10rem;
+    border: 5px solid rebeccapurple;
+    border-radius: 10px;
+    padding: 10px;
+    letter-spacing: 1px;
+    color: black;
+    background-image: url(image.jpg);
+}
+
+.span {
+    text-decoration: underline;
+   
+}
+
+.form {
+    position: relative;
+    top: 10rem;
+    text-align: center;
+    height: auto;
+    width: 60%;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 0 auto;
+    padding: 20px;
+    background-image: url(image.jpg);
+   
+}
+
+.form h1 {
+    text-decoration: underline;
+    color: #2196F3;
+}
+
+.form input {
+    height: 2.25rem;
+    width: 13rem;
+    margin: 10px;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.form input:focus{
+    border: 3px solid #2196F3;
+}
+
+.form label {
+    font-size: 1.25rem;
+}
+
+.error{
+    height: 22rem;
+    width: 22rem;
+    border-radius: 50%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+    top:12rem;
+    background-image: url(emoji.jpg);
+    
+}
+
+.edit-div {
+    height: auto;
+    width: 40rem;
+    border: 4px solid rebeccapurple;
+    border-radius: 10px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #d00909;
+    background-image: url(image.jpg);
+    position: relative;
+    top: 10rem;
+}
+
+.edit-div input {
+    height: 3rem;
+    width: 18rem;
+    margin-top: 1rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+}
+
+.edit-div input:focus {
+    border: 3px solid #2196F3;
+}
